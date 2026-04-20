@@ -1,0 +1,13 @@
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Audio files (too large for GitHub, download separately)
+iKala/Wavfile/
+
+# OS
+.DS_Store
+Thumbs.db
